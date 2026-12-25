@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Accessories store</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <script src="script.js"></script>
+  <body>
+    <div class="menu">
+      <main>
+        <h1>Axoo ~ ssories</h1>
+
+       <div class="icons">
+         <a href="index.html">Home</a>
+         <a href="https://www.facebook.com" target="_blank">Facebook</a>
+         <a href="https://www.instagram.com" target="_blank">Instagram</a>
+       </div>
+        <hr>
+        <section>
+          <h2>Necklaces</h2>
+          <img src="C:\Users\Laptop Market\Desktop\assignments\pexels-gursher-gill-63702010-29080968.jpg" width="70" height="70" />
+          <article class="item">
+            <p class="select">Gold Necklace</p><p class="price">300 l.e</p>
+            <input type="number" id="goldNecklace" value="0" min="0">
+            <button class="selectnum" onclick="addToCart('Gold Necklace', 300, 'goldNecklace')">Add to Cart</button>
+          </article>
+          <article class="item">
+            <p class="select">Silver Necklace</p><p class="price">275 l.e</p>
+           <input type="number" id="SilverNecklace" value="0" min="0">
+           <button class="selectnum" onclick="addToCart('Silver Necklace', 275, 'SilverNecklace')">Add to Cart</button>
+          </article>
+          <article class="item">
+            <p class="select">Colorful Necklace</p><p class="price">175 l.e</p>
+            <input type="number" id="ColorfulNecklace" value="0" min="0">
+            <button class="selectnum" onclick="addToCart('Colorful Necklace', 175, 'ColorfulNecklace')">Add to Cart</button>
+          </article>
+          <article class="item">
+            <p class="select">Gemstone Necklace</p><p class="price">400 l.e</p>
+           <input type="number" id="GemstoneNecklace" value="0" min="0">
+           <button class="selectnum" onclick="addToCart('Gemstone Necklace', 400, 'GemstoneNecklace')">Add to Cart</button>
+          </article>
+        </section>
+        <section>
+          <h2>Rings</h2>
+          <img src="C:\Users\Laptop Market\Desktop\assignments\rings.jpg" width="70" height="70"/>
+          <article class="item">
+            <p class="select">Gold Ring</p><p class="price">500 l.e</p>
+            <input type="number" id="GoldRing" value="0" min="0">
+           <button class="selectnum" onclick="addToCart('Gold Ring', 500, 'GoldRing')">Add to Cart</button>
+          </article>
+          <article class="item">
+            <p class="select">Silver Ring</p><p class="price">275 l.e</p>
+            <input type="number" id="SilverRing" value="0" min="0">
+           <button class="selectnum" onclick="addToCart('Silver Ring', 275, 'SilverRing')">Add to Cart</button>
+          </article>
+          <article class="item">
+            <p class="select">Gemstone Ring</p><p class="price">300 l.e</p>
+            <input type="number" id="GemstoneRing" value="0" min="0">
+           <button class="selectnum" onclick="addToCart('Gemstone Ring', 300, 'GemstoneRing')">Add to Cart</button>
+          </article>
+          <article class="item">
+            <p class="select">Pandora Ring</p><p class="price">425 l.e</p>
+            <input type="number" id="PandoraRing" value="0" min="0">
+           <button class="selectnum" onclick="addToCart('Pandora Ring', 425, 'PandoraRing')">Add to Cart</button>
+          </article>
+        </section>
+      </main>
+      <hr class="bottom-line">
+      <br>
+      <footer>
+         <p id="cart">Cart: 0 🛒</p>
+
+        <section>
+         <label for="name">Name:</label>
+         <input type="text" id="name" placeholder="Your name">
+
+         <label for="address">Address:</label>
+         <input type="text" id="address" placeholder="Your address" required>
+       </section>
+        <button class="button" onclick="CheckOut()">Checkout</button>
+      </footer>
+    </div>
+  </body>
+</html>
