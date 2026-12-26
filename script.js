@@ -30,18 +30,17 @@ function CheckOut() {
         return;
     }
 
-    let name = prompt("Enter your name:");
-    if (!name || name.trim() === "") {
+    let name = document.getElementById("name").value.trim();
+    if (name === "") {
         alert("Name is required!");
         return;
     }
 
-    let address = prompt("Enter your address:");
-    if (!address || address.trim() === "") {
+    let address = document.getElementById("address").value.trim();
+    if (address === "") {
         alert("Address is required!");
         return;
     }
-
     let itemsList = cartItems.join("\n");
 
     alert(
