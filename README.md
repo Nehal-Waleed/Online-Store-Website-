@@ -1,5 +1,5 @@
 # Online Store Website
-
+🔗 **[Live Demo](https://nehal-waleed.github.io/Online-Store-Website-/)**
 ## Overview
 A simple accessories store website developed using HTML, CSS, and JavaScript. The website allows users to browse products, select quantities, add items to a shopping cart, and proceed to checkout.
 
